@@ -8,4 +8,4 @@
 ## Implementación de tres patrones GoF
 
 ## Resumen Sonarqube
-<img width="1447" height="813" alt="image" src="https://github.com/user-attachments/assets/5b08bb71-542f-4e87-91b8-652d8001a649" />
+<img width="1440" height="800" alt="image" src="https://github.com/user-attachments/assets/5b08bb71-542f-4e87-91b8-652d8001a649" />
