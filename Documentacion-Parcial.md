@@ -3,4 +3,4 @@
 
 # Refactorización hacia Arquitectura Hexagonal
 <img width="750" height="600" alt="Dominio2" src="https://github.com/user-attachments/assets/89339782-169c-4f69-a8d0-b668498b86d1" />
-<img width="3738" height="1506" alt="Arquitectura2" src="https://github.com/user-attachments/assets/652481a8-46ec-4a2d-a1a3-25f56c85cdb1" />
+<img width="3000" height="1000" alt="Arquitectura2" src="https://github.com/user-attachments/assets/652481a8-46ec-4a2d-a1a3-25f56c85cdb1" />
