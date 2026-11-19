@@ -2,5 +2,5 @@
 [actividad1.pdf](https://github.com/user-attachments/files/35058026/actividad1.pdf)
 
 # Refactorización hacia Arquitectura Hexagonal
-<img width="752" height="602" alt="Dominio2" src="https://github.com/user-attachments/assets/89339782-169c-4f69-a8d0-b668498b86d1" />
+<img width="750" height="600" alt="Dominio2" src="https://github.com/user-attachments/assets/89339782-169c-4f69-a8d0-b668498b86d1" />
 <img width="3738" height="1506" alt="Arquitectura2" src="https://github.com/user-attachments/assets/652481a8-46ec-4a2d-a1a3-25f56c85cdb1" />
