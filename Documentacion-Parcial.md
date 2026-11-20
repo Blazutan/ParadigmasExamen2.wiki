@@ -7,7 +7,7 @@
 
 ## Implementación de tres patrones GoF
 [Actividad3.pdf](https://github.com/user-attachments/files/35104323/Actividad3.pdf)
-
+<img width="1742" height="500" alt="Dominio3" src="https://github.com/user-attachments/assets/f2502b6f-39e9-4530-976d-9e701fe467d0" />
 
 ## Resumen Sonarqube
 <img width="1440" height="500" alt="image" src="https://github.com/user-attachments/assets/5b08bb71-542f-4e87-91b8-652d8001a649" />
